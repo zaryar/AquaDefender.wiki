@@ -8,7 +8,7 @@
 - **Invincible Mode**: Activate with the `I` key.
 
 ### Detailed Wave System
-For more information about how the wave system works, see [Wave System Documentation](WaveSystem.md).
+For more information about how the wave system works, see [Wave System Documentation](https://github.com/zaryar/AquaDefender/wiki/Anleitung-zur-Konfiguration-des-Wellensystems).
 
 ### Detailed Shop System
 For more information about how the Shop system works, see ...
