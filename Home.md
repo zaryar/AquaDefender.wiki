@@ -9,3 +9,6 @@
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](WaveSystem.md).
+
+### Detailed Shop System
+For more information about how the Shop system works, see ...
