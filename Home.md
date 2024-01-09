@@ -16,6 +16,7 @@
 - **Camper Enemy**: Stays in one place, often attacking from a distance or when the player approaches.
 - **Hidden Enemy**: Hide Behind Objects
 - **Patrol Enemy**: Moves along a set path or area, watching for the player.
+## How to setup new models using these archetypes: [Setup guide](How to setup enemy prefabs).
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](https://github.com/zaryar/AquaDefender/wiki/Anleitung-zur-Konfiguration-des-Wellensystems).
