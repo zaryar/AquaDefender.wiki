@@ -12,7 +12,7 @@
 - **Waterdrops**: These are the ammunition for the Water Gun.
 
 ### Enemy Types
-- **Basic Enemy**: Attacks the player with a sword.
+- **Basic Enemy**: Attacks the player with a sword. Dopd Water and Coin
 - **Camper Enemy**: Stays in one place, often attacking from a distance or when the player approaches.
 - **Hidden Enemy**: Hide Behind Objects
 - **Patrol Enemy**: Moves along a set path or area, watching for the player.
