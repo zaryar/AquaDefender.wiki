@@ -1,10 +1,11 @@
-### Player Controals
-- Movment: W, A, S, D
-- Shoot watergun: RightClick
-- Noemal Gun: LeftClick 
-- Spawn Explosiv Barrol: SPACE
-- Change Wappon: E
-- Swort Atteck: LeftClick
+### Player Controls
+- **Movement**: Use `W`, `A`, `S`, `D` keys for navigation.
+- **Water Gun**: Activate with the `Right Click`.
+- **Regular Gun**: Fire using the `Left Click`.
+- **Spawn Explosive Barrel**: Press `SPACE`.
+- **Change Weapon**: Switch weapons with the `E` key.
+- **Sword Attack**: Engage with a `Left Click`.
+
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](WaveSystem.md).
