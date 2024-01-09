@@ -9,6 +9,7 @@
 
 ### Ingame Items
 - **Barrel**
+- **Waterdrops**: Munition für Watergun
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](https://github.com/zaryar/AquaDefender/wiki/Anleitung-zur-Konfiguration-des-Wellensystems).
