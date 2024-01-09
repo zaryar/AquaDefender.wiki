@@ -8,8 +8,14 @@
 - **Invincible Mode**: Activate with the `I` key.
 
 ### Ingame Items
-- **Barrel**
-- **Waterdrops**: Munition für Watergun
+- **Barrel**: An explosive object that can be used in the game.
+- **Waterdrops**: These are the ammunition for the Water Gun.
+
+### Enemy Types
+- **Basic Enemy**: Attacks the player with a sword.
+- **Camper Enemy**: Stays in one place, often attacking from a distance or when the player approaches.
+- **Hidden Enemy**: Hide Behind Objects
+- **Patrol Enemy**: Moves along a set path or area, watching for the player.
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](https://github.com/zaryar/AquaDefender/wiki/Anleitung-zur-Konfiguration-des-Wellensystems).
