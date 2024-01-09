@@ -5,7 +5,7 @@
 - **Spawn Explosive Barrel**: Press `SPACE`.
 - **Change Weapon**: Switch weapons with the `E` key.
 - **Sword Attack**: Engage with a `Left Click`.
-
+- **Invincible Mode**: Activate with the `I` key.
 
 ### Detailed Wave System
 For more information about how the wave system works, see [Wave System Documentation](WaveSystem.md).
