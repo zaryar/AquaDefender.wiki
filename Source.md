@@ -7,3 +7,5 @@ Palm Tree : https://assetstore.unity.com/packages/3d/vegetation/trees/palm-tree-
 Open Chest Sound: https://freesound.org/people/kickhat/sounds/663168/
 
 Grass Texture: https://assetstore.unity.com/packages/2d/textures-materials/floors/hand-painted-grass-texture-78552
+
+Water Shader: https://assetstore.unity.com/packages/2d/textures-materials/water/simple-water-shader-urp-191449
