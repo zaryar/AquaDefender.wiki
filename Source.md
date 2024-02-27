@@ -1,3 +1,7 @@
 Low Poly fire: https://assetstore.unity.com/packages/vfx/particles/fire-explosions/low-poly-fire-244190
+
 Low Poly Island: https://assetstore.unity.com/packages/3d/environments/low-poly-tropical-island-lite-242437
+
 Palm Tree : https://assetstore.unity.com/packages/3d/vegetation/trees/palm-tree-123890
+
+Open Chest Sound: https://freesound.org/people/kickhat/sounds/663168/
