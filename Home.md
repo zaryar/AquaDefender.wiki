@@ -7,6 +7,7 @@
 - **Sword Attack**: Engage with a `Left Click`.
 - **Invincible Mode**: Activate with the `I` key.
 - **Open Chest**: Open with the `Left Click` key.
+- **Open Shop**: Open with the `F` key.
 
 ### Ingame Items
 - **Barrel**: An explosive object that can be used in the game.
