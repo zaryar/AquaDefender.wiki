@@ -5,8 +5,11 @@ Low Poly Island: https://assetstore.unity.com/packages/3d/environments/low-poly-
 Palm Tree : https://assetstore.unity.com/packages/3d/vegetation/trees/palm-tree-123890
 
 Open Chest Sound:
+
 https://freesound.org/people/kickhat/sounds/663168/
+
 https://freesound.org/people/EpicSoundEffects/sounds/475880/
+
 https://freesound.org/people/LittleRobotSoundFactory/sounds/270468/
 
 Grass Texture: https://assetstore.unity.com/packages/2d/textures-materials/floors/hand-painted-grass-texture-78552
