@@ -19,3 +19,5 @@ Water Shader: https://assetstore.unity.com/packages/2d/textures-materials/water/
 Heart/Drop/Ghost: Library Microsoft Paint 3D
 
 Coin: Painted with Microsoft Paint 3D
+
+Snowflake: https://www.flaticon.com/search?word=snow%20flake
