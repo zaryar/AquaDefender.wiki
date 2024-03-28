@@ -5,7 +5,7 @@
 - **Spawn Explosive Barrel**: Press `SPACE`.
 - **Change Weapon**: Switch weapons with the `E` key.
 - **Sword Attack**: Engage with a `Left Click`.
-- **Invincible Mode**: Activate with the `I` key.
+- **Invisible Mode**: Activate with the `I` or `Q` key.
 - **Open Chest**: Open with the `Left Click` key.
 - **Open Shop**: Open with the `F` key.
 
