@@ -21,3 +21,5 @@ Heart/Drop/Ghost: Library Microsoft Paint 3D
 Coin: Painted with Microsoft Paint 3D
 
 Snowflake: https://www.flaticon.com/search?word=snow%20flake
+
+Trailer: https://freesound.org/people/Fission9/sounds/504641/
