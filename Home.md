@@ -8,6 +8,7 @@
 - **Invisible Mode**: Activate with the `I` or `Q` key.
 - **Open Chest**: Open with the `Left Click` key.
 - **Open Shop**: Open with the `F` key.
+- **Get on Ship**: Walk to the ship and press 'F' key.
 
 ### Ingame Items
 - **Barrel**: An explosive object that can be used in the game.
